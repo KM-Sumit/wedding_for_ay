@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#21151c">
+<title>Ayush & Priya — The Wedding</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--night:#21151c;--wine:#572532;--rose:#a95e63;--cream:#f5eddf;--paper:#e8dac5;--gold:#c8a46b;--muted:#b9a99a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}
+.cursor-glow{position:fixed;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,#c8a46b12,transparent 68%);pointer-events:none;z-index:0;transform:translate(-50%,-50%)}
+.preloader{position:fixed;inset:0;background:var(--night);z-index:100;display:grid;place-items:center;transition:opacity 1s,visibility 1s}.preloader.out{opacity:0;visibility:hidden}.pre-inner{text-align:center}.pre-mark{font:42px Italiana;color:var(--gold);border:1px solid #c8a46b66;width:94px;height:94px;border-radius:50%;display:grid;place-items:center;margin:0 auto 25px;animation:spin 18s linear infinite}.pre-title{font:12px 'DM Sans';letter-spacing:5px;text-transform:uppercase;color:var(--muted)}.pre-sub{font:italic 18px 'Playfair Display';color:var(--gold);margin-top:12px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.topbar{position:absolute;z-index:5;top:0;left:0;width:100%;padding:28px 5vw;display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#e8d9c4}.brand{font:22px Italiana;letter-spacing:1px;color:var(--gold)}.nav{display:flex;gap:28px}.nav a{opacity:.75;transition:.3s}.nav a:hover{opacity:1;color:var(--gold)}
+.hero{min-height:100svh;position:relative;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;padding:110px 8vw 70px;background:radial-gradient(ellipse at 20% 60%,#653140 0,transparent 43%),linear-gradient(120deg,#21151c,#2b1b23 60%,#1c1419);overflow:hidden}
+.hero:before{content:"";position:absolute;inset:22px;border:1px solid #c8a46b35;pointer-events:none}
+.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #c8a46b28;border-radius:50%;right:8%;top:50%;transform:translateY(-50%);box-shadow:0 0 0 18px #c8a46b08,0 0 0 38px #c8a46b06}
+.hero-copy{position:relative;z-index:2;padding:30px 0}.eyebrow{font-size:10px;letter-spacing:5px;text-transform:uppercase;color:var(--gold)}.hero h1{font:clamp(68px,9vw,142px)/.78 Italiana,serif;font-weight:400;letter-spacing:-3px;margin:35px 0 28px}.hero h1 span{display:block;color:var(--gold);font:italic clamp(42px,6vw,82px)/1 'Playfair Display';margin:18px 0 14px 12%}.hero-desc{max-width:370px;font:italic 20px/1.55 'Playfair Display';color:#d6c6b7}.hero-date{display:flex;align-items:center;gap:14px;margin-top:38px;color:var(--gold);font-size:11px;letter-spacing:3px}.hero-date:before{content:"";width:42px;height:1px;background:var(--gold)}
+.hero-image{position:relative;z-index:2;justify-self:center;width:min(82%,440px);height:min(72vh,620px);min-height:430px}.hero-image:before{content:"";position:absolute;inset:-13px 13px 13px -13px;border:1px solid var(--gold);z-index:-1}.hero-image img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:saturate(.78) contrast(1.03)}.image-caption{position:absolute;bottom:-34px;right:0;font:italic 15px 'Playfair Display';color:var(--gold)}
+.vertical-note{position:absolute;right:3vw;bottom:90px;writing-mode:vertical-rl;font-size:9px;letter-spacing:4px;color:#a99788;text-transform:uppercase}
+.scroll-cue{position:absolute;bottom:27px;left:8vw;display:flex;gap:14px;align-items:center;color:#bba995;font-size:9px;letter-spacing:3px;text-transform:uppercase}.scroll-cue i{display:block;width:50px;height:1px;background:var(--gold)}
+.section{padding:130px 8vw;position:relative;z-index:1}.section-head{text-align:center;max-width:720px;margin:0 auto 55px}.kicker{font-size:9px;letter-spacing:5px;text-transform:uppercase;color:var(--gold)}h2{font:clamp(42px,6vw,76px)/1.02 Italiana;margin:18px 0;color:var(--cream);font-weight:400}.section-head p{font:italic 19px/1.65 'Playfair Display';color:#bfb0a4}
+.story{background:var(--cream);color:var(--night);display:grid;grid-template-columns:.85fr 1.15fr;gap:9vw;align-items:center}.story .kicker{color:#956e42}.story h2{color:var(--wine)}.story-copy p{font:italic 20px/1.7 'Playfair Display';color:#66534c;max-width:490px}.story-image{position:relative;max-width:480px}.story-image img{width:100%;display:block;max-height:590px;object-fit:cover;object-position:50% 20%;filter:saturate(.78)}.story-image:after{content:"";position:absolute;inset:15px -15px -15px 15px;border:1px solid #b88d55;pointer-events:none}.monogram{font:italic 20px 'Playfair Display';color:#956e42;margin-top:34px}
+.countdown-section{background:#2b1b23;text-align:center}.countdown{display:flex;justify-content:center;gap:clamp(22px,6vw,85px);margin:50px auto 0;flex-wrap:wrap}.time-unit strong{display:block;font:clamp(48px,8vw,88px) Italiana;color:var(--gold);font-weight:400}.time-unit span{font-size:9px;letter-spacing:4px;text-transform:uppercase;color:#c5b5a7}.date-line{margin-top:55px;color:#c9b9a9;font:italic 19px 'Playfair Display'}
+.details{background:#eee2d0;color:var(--night)}.details h2{color:var(--wine)}.detail-grid{max-width:1000px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #c8ae89;border-bottom:1px solid #c8ae89}.detail{padding:45px 25px;text-align:center}.detail+ .detail{border-left:1px solid #c8ae89}.detail-num{font:italic 16px 'Playfair Display';color:#a47b49}.detail h3{font:30px Italiana;color:var(--wine);font-weight:400;margin:17px 0}.detail p{font:14px/1.8 'DM Sans';color:#6c5b50}
+.film{background:var(--night)}.film-frame{max-width:920px;margin:auto;position:relative;padding:12px;border:1px solid #b9955f}.film-frame:before,.film-frame:after{content:"✦";position:absolute;color:var(--gold);font-size:20px;background:var(--night);padding:0 10px}.film-frame:before{top:-13px;left:30px}.film-frame:after{bottom:-13px;right:30px}.film-frame video{width:100%;display:block;max-height:600px;background:#120d10}.film-caption{text-align:center;font:italic 16px 'Playfair Display';color:#b9a99a;margin-top:30px}
+.closing{min-height:70vh;display:grid;place-items:center;text-align:center;background:linear-gradient(#281821d9,#281821ed),url('assets/couple-photo.jpg') center 30%/cover}.closing h2{font-size:clamp(54px,8vw,100px);color:var(--gold)}.closing p{font:italic 21px 'Playfair Display';color:#e0d2c4}.whatsapp{display:inline-block;margin-top:28px;border:1px solid var(--gold);padding:15px 26px;color:var(--gold);font-size:9px;letter-spacing:3px;text-transform:uppercase;transition:.3s}.whatsapp:hover{background:var(--gold);color:var(--night)}
+footer{padding:30px 6vw;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#9d8e82;font-size:9px;letter-spacing:2px;text-transform:uppercase;border-top:1px solid #ffffff15}.footer-brand{font:20px Italiana;color:var(--gold);letter-spacing:1px}
+.reveal{opacity:0;transform:translateY(35px);transition:opacity 1s ease,transform 1s ease}.reveal.on{opacity:1;transform:none}
+.petal{position:fixed;z-index:20;top:-30px;pointer-events:none;color:#d8a7a1;animation:drift linear forwards;opacity:.75}@keyframes drift{to{transform:translate(var(--x),110vh) rotate(700deg);opacity:0}}
+@media(max-width:800px){.nav{display:none}.hero{grid-template-columns:1fr;padding:130px 9vw 85px;gap:50px}.hero-copy{padding:0}.hero h1{font-size:clamp(70px,17vw,110px)}.hero-image{width:75%;height:55vh;min-height:360px;justify-self:end;margin-right:7%}.vertical-note{display:none}.scroll-cue{left:9vw}.story{grid-template-columns:1fr;gap:55px}.story-image{width:82%;margin:auto}.story-copy{text-align:center}.story-copy p{margin:auto}.detail-grid{grid-template-columns:1fr}.detail+.detail{border-left:0;border-top:1px solid #c8ae89}.section{padding:90px 8vw}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="cursor-glow" id="glow"></div>
+<div class="preloader" id="preloader"><div class="pre-inner"><div class="pre-mark">A <span style="font:italic 22px 'Playfair Display';color:#f1dfc5">&</span> P</div><div class="pre-title">A celebration of love</div><div class="pre-sub">Ayush & Priya · 16.02.2027</div></div></div>
+<header class="topbar"><div class="brand">A <span style="color:#eee2d0">&</span> P</div><nav class="nav"><a href="#story">Our story</a><a href="#countdown">The date</a><a href="#details">Celebration</a><a href="#film">Moments</a></nav><div>16 / 02 / 27</div></header>
+<main>
+<section class="hero">
+ <div class="hero-copy">
+  <div class="eyebrow">A new chapter begins</div>
+  <h1>Ayush<span>&</span>Priya</h1>
+  <div class="hero-desc">Two souls, one beautiful journey. With hearts full of joy, we invite you to celebrate our forever.</div>
+  <div class="hero-date">TUESDAY · 16 FEBRUARY 2027</div>
+ </div>
+ <div class="hero-image"><img src="assets/couple-photo.jpg" alt="Ayush and Priya"><div class="image-caption">Together, always.</div></div>
+ <div class="vertical-note">A day to remember · A love to celebrate</div>
+ <a class="scroll-cue" href="#story"><i></i> Discover our celebration</a>
+</section>
+<section class="section story" id="story">
+ <div class="story-image reveal"><img src="assets/couple-photo.jpg" alt="The couple"></div>
+ <div class="story-copy reveal"><div class="kicker">The beginning of forever</div><h2>A little more<br><em>about us.</em></h2><p>Some stories are written in the stars. Ours is a new journey filled with promise, laughter and countless memories yet to be made. We would be honoured to have you beside us as we begin this beautiful chapter.</p><div class="monogram">With love, Ayush & Priya</div></div>
+</section>
+<section class="section countdown-section" id="countdown">
+ <div class="section-head reveal"><div class="kicker">Save the date</div><h2>The wait is almost over.</h2><p>One special day. A lifetime of memories.</p></div>
+ <div class="countdown reveal"><div class="time-unit"><strong id="days">--</strong><span>Days</span></div><div class="time-unit"><strong id="hours">--</strong><span>Hours</span></div><div class="time-unit"><strong id="minutes">--</strong><span>Minutes</span></div><div class="time-unit"><strong id="seconds">--</strong><span>Seconds</span></div></div>
+ <div class="date-line">16 February 2027 · The day we say “I do”</div>
+</section>
+<section class="section details" id="details">
+ <div class="section-head reveal"><div class="kicker">The celebration</div><h2>Join us for the day.</h2><p>We cannot wait to celebrate this milestone with our favourite people.</p></div>
+ <div class="detail-grid reveal">
+  <div class="detail"><div class="detail-num">01 / WHEN</div><h3>The Wedding</h3><p>16 February 2027<br>Time to be announced</p></div>
+  <div class="detail"><div class="detail-num">02 / WHERE</div><h3>The Venue</h3><p>Venue details coming soon<br>We look forward to welcoming you</p></div>
+  <div class="detail"><div class="detail-num">03 / WHAT TO WEAR</div><h3>Festive elegance</h3><p>Traditional attire<br>Bring your brightest smiles</p></div>
+ </div>
+</section>
+<section class="section film" id="film">
+ <div class="section-head reveal"><div class="kicker">A moving memory</div><h2>Moments, in motion.</h2><p>A little glimpse of the people and memories at the heart of this celebration.</p></div>
+ <div class="film-frame reveal"><video controls playsinline preload="metadata" poster="assets/couple-photo.jpg"><source src="assets/couple-video.mp4" type="video/mp4">Your browser does not support video.</video></div>
+ <div class="film-caption">Press play and enjoy the moment.</div>
+</section>
+<section class="section closing">
+ <div class="reveal"><div class="kicker">Your presence is our present</div><h2>Celebrate with us.</h2><p>With love, laughter and blessings — we hope to see you there.</p><a class="whatsapp" target="_blank" rel="noopener" href="https://wa.me/?text=Please%20join%20us%20to%20celebrate%20Ayush%20%26%20Priya%27s%20wedding%20on%2016%20February%202027.">Share the invitation ↗</a></div>
+</section>
+</main>
+<footer><div class="footer-brand">Ayush & Priya</div><div>16 February 2027</div><div>Made with love · Wedding invitation</div></footer>
+<script>
+window.addEventListener('load',()=>setTimeout(()=>document.getElementById('preloader').classList.add('out'),900));
+const target=new Date('2027-02-16T19:00:00+05:30').getTime();
+function tick(){let t=Math.max(0,target-Date.now());document.getElementById('days').textContent=Math.floor(t/86400000);document.getElementById('hours').textContent=String(Math.floor(t/3600000)%24).padStart(2,'0');document.getElementById('minutes').textContent=String(Math.floor(t/60000)%60).padStart(2,'0');document.getElementById('seconds').textContent=String(Math.floor(t/1000)%60).padStart(2,'0')}tick();setInterval(tick,1000);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+function petals(){for(let i=0;i<24;i++){let p=document.createElement('span');p.className='petal';p.textContent=['✦','✧','❀'][Math.floor(Math.random()*3)];p.style.left=Math.random()*100+'vw';p.style.fontSize=(10+Math.random()*15)+'px';p.style.animationDuration=(8+Math.random()*8)+'s';p.style.animationDelay=(Math.random()*9)+'s';p.style.setProperty('--x',(Math.random()*180-90)+'px');document.body.appendChild(p);setTimeout(()=>p.remove(),18000)}}petals();setInterval(petals,14000);
+const glow=document.getElementById('glow');window.addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'});
+</script>
+</body></html>

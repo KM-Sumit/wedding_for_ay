@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#741f2b">
+<title>Ayush & Priya — Wedding Invitation</title>
+<style>
+:root{--wine:#741f2b;--gold:#c49a55;--cream:#fff8ed;--ink:#3a2422}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+button,a{font:inherit}.cover{min-height:100svh;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(ellipse at center,#fff8ed 0,#f0dfc6 70%,#d9b98b 100%);position:relative;overflow:hidden}
+.cover:before,.cover:after{content:"✦";position:absolute;color:#b98b46;font-size:clamp(120px,24vw,260px);opacity:.18}.cover:before{top:2%;left:3%}.cover:after{bottom:0;right:4%}
+.cover-card{position:relative;z-index:1;border:1px solid var(--gold);outline:1px solid #c49a5566;outline-offset:8px;padding:clamp(30px,6vw,64px) clamp(24px,7vw,80px);max-width:650px;width:100%;background:#fffaf2d9;box-shadow:0 20px 60px #6d42151c}
+.om{font-size:28px;color:var(--wine);margin-bottom:20px}.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:12px Arial,sans-serif;color:#8b6b42}
+h1{font-size:clamp(42px,10vw,78px);font-weight:normal;line-height:1.02;color:var(--wine);margin:18px 0}
+.amp{color:var(--gold);font-style:italic}.date{letter-spacing:.15em;font:14px Arial,sans-serif;margin:20px 0 28px}
+.btn{display:inline-block;border:0;background:var(--wine);color:white;padding:14px 24px;text-decoration:none;cursor:pointer;letter-spacing:.08em;font:12px Arial,sans-serif;text-transform:uppercase;border-radius:2px}
+section{padding:76px 20px;max-width:1080px;margin:auto;text-align:center}.section-label{font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.24em;color:#9b7641}
+h2{font-weight:normal;color:var(--wine);font-size:clamp(30px,5vw,48px);margin:12px 0 24px}
+.intro{max-width:680px;margin:0 auto;line-height:1.9;font-size:18px}
+.photo-wrap{max-width:680px;margin:34px auto 0;position:relative}
+.photo-wrap img{width:100%;display:block;border:8px solid #fffaf2;box-shadow:0 14px 40px #57332320}
+.ornament{color:var(--gold);font-size:28px;margin:20px}
+.countdown{display:flex;justify-content:center;gap:clamp(10px,4vw,36px);flex-wrap:wrap;margin:32px 0}
+.unit{min-width:68px}.unit strong{display:block;color:var(--wine);font-size:clamp(30px,6vw,48px);font-weight:normal}.unit span{font:10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#876b4c}
+.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:30px}
+.detail{border:1px solid #d9c49e;padding:25px;background:#fffaf4}.detail h3{font-weight:normal;color:var(--wine);font-size:23px;margin:10px 0}.detail p{line-height:1.7;margin:8px 0}
+.video{width:100%;max-width:760px;display:block;margin:30px auto;border:8px solid #fffaf2;box-shadow:0 14px 40px #57332320;background:#211b19}
+.rsvp{background:#f2e5d2;border-top:1px solid #d8bd8e;border-bottom:1px solid #d8bd8e}
+footer{text-align:center;padding:50px 20px;background:var(--wine);color:#fff2dd;line-height:1.8}
+footer strong{font-size:32px;font-weight:normal}
+.small{font:12px Arial,sans-serif;color:#98764f;letter-spacing:.08em}
+@media(max-width:560px){section{padding:56px 18px}.cover-card{padding:34px 22px}.intro{font-size:16px}}
+</style>
+</head>
+<body>
+<header class="cover" id="top">
+  <div class="cover-card">
+    <div class="om">॥ श्री गणेशाय नमः ॥</div>
+    <div class="eyebrow">A wedding invitation</div>
+    <h1>Ayush<br><span class="amp">&</span><br>Priya</h1>
+    <div class="date">16 · FEBRUARY · 2027</div>
+    <p class="intro" style="font-size:16px">Two hearts, one beautiful beginning.<br>Join us as we celebrate love and togetherness.</p>
+    <a class="btn" href="#invitation">Open Invitation ↓</a>
+  </div>
+</header>
+
+<main>
+<section id="invitation">
+  <div class="section-label">With the blessings of the Almighty</div>
+  <h2>Ayush weds Priya</h2>
+  <p class="intro">Together with our families, we invite you to share in the joy of our wedding and bless us as we begin this new chapter of life.</p>
+  <div class="ornament">❦</div>
+  <div class="photo-wrap"><img src="assets/couple-photo.jpg" alt="Ayush and Priya wedding invitation photo"></div>
+</section>
+
+<section>
+  <div class="section-label">Save the date</div>
+  <h2>Counting the days</h2>
+  <p class="intro">Until we celebrate our forever</p>
+  <div class="countdown" aria-label="Wedding countdown">
+    <div class="unit"><strong id="days">—</strong><span>Days</span></div>
+    <div class="unit"><strong id="hours">—</strong><span>Hours</span></div>
+    <div class="unit"><strong id="minutes">—</strong><span>Minutes</span></div>
+    <div class="unit"><strong id="seconds">—</strong><span>Seconds</span></div>
+  </div>
+  <div class="ornament">✦</div>
+  <div class="details">
+    <article class="detail"><div class="section-label">When</div><h3>16 February 2027</h3><p>Wedding celebration<br>Time to be announced</p></article>
+    <article class="detail"><div class="section-label">Where</div><h3>Venue to be announced</h3><p>We look forward to celebrating with you.</p></article>
+    <article class="detail"><div class="section-label">Dress code</div><h3>Festive & Traditional</h3><p>Wear your favourite celebration attire.</p></article>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">A little memory</div>
+  <h2>Our special moments</h2>
+  <p class="intro">A glimpse of the two of us, and the beautiful journey ahead.</p>
+  <video class="video" controls playsinline preload="metadata" poster="assets/couple-photo.jpg">
+    <source src="assets/couple-video.mp4" type="video/mp4">
+    Your browser does not support video playback.
+  </video>
+</section>
+
+<section class="rsvp" style="max-width:none">
+  <div class="section-label">With love</div>
+  <h2>We hope you can join us</h2>
+  <p class="intro">Your presence and blessings will make our day even more special.</p>
+  <a class="btn" href="https://wa.me/?text=We%20are%20celebrating%20Ayush%20%26%20Priya%27s%20wedding%20on%2016%20February%202027.%20Please%20join%20us!" target="_blank" rel="noopener">Share invitation on WhatsApp</a>
+</section>
+</main>
+<footer>
+  <div class="om">॥ श्री गणेशाय नमः ॥</div>
+  <strong>Ayush <span style="color:#d9b875">&</span> Priya</strong>
+  <div>16 February 2027</div>
+  <p class="small" style="color:#e8d4b4">With love and gratitude</p>
+</footer>
+<script>
+const target = new Date('2027-02-16T00:00:00+05:30').getTime();
+function tick(){
+ const diff=Math.max(0,target-Date.now());
+ document.getElementById('days').textContent=Math.floor(diff/86400000);
+ document.getElementById('hours').textContent=String(Math.floor(diff/3600000)%24).padStart(2,'0');
+ document.getElementById('minutes').textContent=String(Math.floor(diff/60000)%60).padStart(2,'0');
+ document.getElementById('seconds').textContent=String(Math.floor(diff/1000)%60).padStart(2,'0');
+}
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>

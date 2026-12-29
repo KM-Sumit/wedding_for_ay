@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#5c1824">
+<title>Ayush & Priya | Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#5c1824;--red:#8e2634;--gold:#c99d52;--cream:#fff6e7;--ink:#3b2420}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f8efdf;color:var(--ink);font-family:'Cormorant Garamond',serif;overflow-x:hidden}
+button{font:inherit}.intro-screen{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:radial-gradient(ellipse,#f9e8c9,#c99c65 95%);transition:opacity 1s,visibility 1s;overflow:hidden}
+.intro-screen.hide{opacity:0;visibility:hidden;pointer-events:none}
+.intro-screen:before,.intro-screen:after{content:"";position:absolute;inset:18px;border:1px solid #8b5d2c;pointer-events:none}.intro-screen:after{inset:26px;border-color:#fff1d0}
+.envelope{width:min(88vw,440px);height:550px;max-height:82vh;position:relative;display:grid;place-items:center;cursor:pointer;filter:drop-shadow(0 20px 30px #4b241e44);animation:float 3s ease-in-out infinite}
+.paper{position:absolute;inset:10% 7% 8%;background:#fff8e9;border:1px solid #c49a5b;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px;transition:transform 1.2s cubic-bezier(.2,.8,.2,1);z-index:1}
+.paper:before{content:"";position:absolute;inset:10px;border:1px solid #d8b879}
+.envelope.open .paper{transform:translateY(-115px) scale(1.02)}
+.env-front{position:absolute;bottom:0;width:100%;height:58%;background:linear-gradient(145deg,#8b2834,#5c1824);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:3}
+.env-flap{position:absolute;top:0;width:100%;height:57%;background:linear-gradient(160deg,#a13b42,#6a1b29);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s;z-index:4}
+.envelope.open .env-flap{transform:rotateX(180deg);z-index:0}
+.seal{position:absolute;z-index:5;bottom:27%;left:50%;transform:translateX(-50%);width:66px;height:66px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f2d28d,#a66b2c);display:grid;place-items:center;color:#6b1c26;font-size:30px;box-shadow:0 3px 8px #35101455;transition:opacity .4s}
+.envelope.open .seal{opacity:0}
+.paper .ganesh{font-family:'Noto Serif Devanagari';font-size:18px;color:var(--wine);margin-bottom:15px}
+.paper .small{letter-spacing:4px;text-transform:uppercase;font-size:12px;color:#94703e}
+.paper h1{font-size:clamp(45px,11vw,68px);line-height:.85;color:var(--wine);font-weight:500;margin:20px 0}
+.paper h1 em{font-size:.72em;color:var(--gold)}
+.paper .date{letter-spacing:3px;font-size:14px;margin-top:18px}
+.tap{position:absolute;bottom:7%;z-index:6;color:#fff2d6;letter-spacing:3px;text-transform:uppercase;font:10px Arial;animation:pulse 1.5s infinite}
+@keyframes float{50%{transform:translateY(-9px)}}@keyframes pulse{50%{opacity:.45}}
+main{opacity:0;transition:opacity 1.2s}main.show{opacity:1}
+.hero{min-height:100svh;position:relative;display:grid;place-items:center;text-align:center;padding:70px 20px;background:linear-gradient(#3a1510a8,#3a15104d),url('assets/couple-photo.jpg') center 30%/cover fixed;color:#fff7e8}
+.hero:after{content:"";position:absolute;inset:16px;border:1px solid #e5c17b99;pointer-events:none}
+.hero-content{position:relative;z-index:1;text-shadow:0 3px 16px #210d0c}
+.dev{font-family:'Noto Serif Devanagari';font-size:18px;color:#f4d69a}.overline{font-size:13px;letter-spacing:5px;text-transform:uppercase;color:#f4d69a}
+.hero h1{font-size:clamp(58px,12vw,110px);font-weight:400;line-height:.82;margin:30px 0}.hero h1 span{display:block;font-size:.55em;color:#e8c47d;font-style:italic;margin:14px}
+.hero .hero-date{letter-spacing:4px;font-size:18px}.scroll{margin-top:50px;letter-spacing:3px;text-transform:uppercase;font:10px Arial;color:#f7e5c3}.scroll b{display:block;font-size:25px;margin-top:10px;animation:bob 1.5s infinite}
+@keyframes bob{50%{transform:translateY(8px)}}
+section{padding:90px 20px;text-align:center;position:relative}.orn{color:var(--gold);font-size:32px;margin:18px}
+.kicker{font:11px Arial;letter-spacing:4px;text-transform:uppercase;color:#9a713d}
+h2{font-size:clamp(40px,7vw,65px);font-weight:400;color:var(--wine);margin:10px 0 20px}
+.copy{font-size:clamp(19px,3vw,23px);line-height:1.5;max-width:720px;margin:0 auto}
+.frame{max-width:690px;margin:38px auto 0;padding:10px;background:#fffdf5;border:1px solid #d4b477;box-shadow:0 20px 50px #4d29151c;position:relative}
+.frame img{width:100%;display:block}.frame:after{content:"";position:absolute;inset:5px;border:1px solid #d7b77c;pointer-events:none}
+.count{display:flex;justify-content:center;gap:clamp(12px,4vw,42px);margin:35px auto;flex-wrap:wrap}.unit{min-width:65px}.unit strong{display:block;color:var(--wine);font-size:clamp(38px,7vw,58px);font-weight:400}.unit span{font:10px Arial;letter-spacing:2px;color:#96734a;text-transform:uppercase}
+.info{background:#f0e2ca}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;max-width:900px;margin:35px auto}.card{border:1px solid #d0b17c;background:#fff8e9;padding:28px 18px}.card .symbol{font-size:28px;color:var(--gold)}.card h3{font-size:27px;font-weight:500;color:var(--wine);margin:12px 0}.card p{font-size:18px;line-height:1.45;margin:0}
+.story{background:#fff8ec}.story-grid{max-width:950px;margin:35px auto;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;text-align:left}.story-grid img,.story-grid video{width:100%;border:7px solid white;box-shadow:0 10px 28px #5b311c20}.story-grid p{font-size:21px;line-height:1.55}
+.video-wrap{max-width:780px;margin:35px auto}.video-wrap video{width:100%;display:block;border:8px solid #fffdf5;box-shadow:0 15px 45px #492b1b33;background:#201719}
+.gallery{max-width:900px;margin:35px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.gallery img{width:100%;height:240px;object-fit:cover;border:5px solid white;box-shadow:0 8px 22px #40251b20}
+.rsvp{background:var(--wine);color:#fff3dc}.rsvp h2{color:#f4d79e}.rsvp .kicker{color:#e0bd7e}.rsvp .copy{color:#fff0d8}.share{display:inline-block;margin-top:30px;padding:15px 26px;background:#d8b16d;color:#4d1b22;text-decoration:none;font:12px Arial;letter-spacing:2px;text-transform:uppercase}
+footer{text-align:center;padding:60px 20px;background:#3d111b;color:#f6dfb2;font-size:19px}footer h2{color:#f6dfb2;font-size:45px}
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .9s,transform .9s}.reveal.visible{opacity:1;transform:none}
+.petal{position:fixed;top:-30px;z-index:60;pointer-events:none;color:#c13a45;animation:fall linear forwards;text-shadow:0 1px 3px #633}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(650deg);opacity:.15}}
+@media(max-width:650px){.hero{background-attachment:scroll}.story-grid{grid-template-columns:1fr;text-align:center}.gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:180px}.envelope{height:490px}}
+</style>
+</head>
+<body>
+<div class="intro-screen" id="intro" aria-label="Open wedding invitation">
+ <div class="envelope" id="envelope">
+  <div class="paper"><div class="ganesh">॥ श्री गणेशाय नमः ॥</div><div class="small">Wedding invitation</div><h1>Ayush<br><em>&</em><br>Priya</h1><div class="date">16 · 02 · 2027</div></div>
+  <div class="env-flap"></div><div class="env-front"></div><div class="seal">❦</div>
+ </div>
+ <div class="tap">Tap to unroll invitation ↓</div>
+</div>
+<main id="main">
+<header class="hero">
+ <div class="hero-content">
+  <div class="dev">॥ श्री गणेशाय नमः ॥</div><div class="overline">Together with our families</div>
+  <h1>Ayush <span>&</span> Priya</h1>
+  <div class="hero-date">16 FEBRUARY 2027 · WEDDING DAY</div>
+  <div class="scroll">Scroll to explore <b>⌄</b></div>
+ </div>
+</header>
+<section class="reveal">
+ <div class="kicker">With the blessings of the Almighty</div><div class="orn">❦</div><h2>Ayush weds Priya</h2>
+ <p class="copy">Two hearts, two families, one beautiful beginning. We request the pleasure of your company as we celebrate our wedding. Your presence and blessings will make our day unforgettable.</p>
+ <div class="frame"><img src="assets/couple-photo.jpg" alt="Ayush and Priya"></div>
+</section>
+<section class="info reveal">
+ <div class="kicker">Save the date</div><h2>Counting the days</h2><p class="copy">Until our forever begins</p>
+ <div class="count"><div class="unit"><strong id="days">--</strong><span>Days</span></div><div class="unit"><strong id="hours">--</strong><span>Hours</span></div><div class="unit"><strong id="mins">--</strong><span>Minutes</span></div><div class="unit"><strong id="secs">--</strong><span>Seconds</span></div></div>
+ <div class="cards">
+  <div class="card"><div class="symbol">◷</div><h3>When</h3><p>16 February 2027<br>Wedding time to be announced</p></div>
+  <div class="card"><div class="symbol">⌖</div><h3>Where</h3><p>Venue to be announced<br>We can't wait to see you</p></div>
+  <div class="card"><div class="symbol">✧</div><h3>Dress code</h3><p>Festive & traditional<br>Come dressed to celebrate</p></div>
+ </div>
+</section>
+<section class="story reveal">
+ <div class="kicker">A little glimpse of us</div><h2>Our moments</h2><p class="copy">A memory to keep close, and a new journey to begin.</p>
+ <div class="story-grid"><img src="assets/couple-photo.jpg" alt="Couple portrait"><p>From this moment to all the moments still waiting for us — we are grateful to celebrate with the people who mean the most.</p></div>
+ <div class="video-wrap"><video controls playsinline preload="metadata" poster="assets/couple-photo.jpg"><source src="assets/couple-video.mp4" type="video/mp4">Your browser does not support video.</video></div>
+</section>
+<section class="reveal">
+ <div class="kicker">The celebration</div><h2>Made beautiful by you</h2><p class="copy">Please join us with your love, laughter and blessings. We look forward to making memories together.</p>
+ <div class="gallery"><img src="assets/couple-photo.jpg" alt="Ayush"><img src="assets/couple-photo.jpg" alt="Priya"><img src="assets/couple-photo.jpg" alt="Together"></div>
+</section>
+<section class="rsvp reveal">
+ <div class="kicker">With love & gratitude</div><h2>Will you join us?</h2><p class="copy">Your presence is the greatest gift. Save the date and celebrate with us!</p>
+ <a class="share" target="_blank" rel="noopener" href="https://wa.me/?text=You%20are%20invited%20to%20Ayush%20%26%20Priya%27s%20wedding%20on%2016%20February%202027!">Share invitation on WhatsApp</a>
+</section>
+<footer><div class="dev">॥ श्री गणेशाय नमः ॥</div><h2>Ayush & Priya</h2>16 · 02 · 2027<br><small>We can't wait to celebrate with you ♡</small></footer>
+</main>
+<script>
+const intro=document.getElementById('intro'), envelope=document.getElementById('envelope'), main=document.getElementById('main');
+let opened=false;
+function petals(){for(let i=0;i<34;i++){let p=document.createElement('i');p.className='petal';p.textContent=['✿','❀','♥'][Math.floor(Math.random()*3)];p.style.left=Math.random()*100+'vw';p.style.fontSize=(12+Math.random()*17)+'px';p.style.animationDuration=(5+Math.random()*6)+'s';p.style.animationDelay=(Math.random()*2)+'s';p.style.setProperty('--drift',(Math.random()*220-110)+'px');document.body.appendChild(p);setTimeout(()=>p.remove(),13000)}}
+function openInvite(){if(opened)return;opened=true;envelope.classList.add('open');petals();setTimeout(()=>{intro.classList.add('hide');main.classList.add('show');window.scrollTo(0,0)},1350)}
+intro.addEventListener('click',openInvite);intro.addEventListener('touchstart',()=>{}, {passive:true});
+const target=new Date('2027-02-16T19:00:00+05:30').getTime();
+function countdown(){let d=Math.max(0,target-Date.now());document.getElementById('days').textContent=Math.floor(d/86400000);document.getElementById('hours').textContent=String(Math.floor(d/3600000)%24).padStart(2,'0');document.getElementById('mins').textContent=String(Math.floor(d/60000)%60).padStart(2,'0');document.getElementById('secs').textContent=String(Math.floor(d/1000)%60).padStart(2,'0')}
+countdown();setInterval(countdown,1000);
+const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body></html>
